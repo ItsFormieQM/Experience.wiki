@@ -7,8 +7,8 @@ Arrow keys - Work as intended and shown
 W - Up\
 A - Left\
 S - Down\
-D - Right\
+D - Right
 
 Z - Interact\
 X - Cancel\
-C - Settings\
+C - Settings
