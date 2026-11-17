@@ -4,11 +4,11 @@ The movement in Experience uses the standard WASD format, though arrow keys are 
 
 # Movement Table
 Arrow keys - Work as intended and shown
-W - Up
-A - Left
-S - Down
-D - Right
+W - Up\
+A - Left\
+S - Down\
+D - Right\
 
-Z - Interact
-X - Cancel
-C - Settings
+Z - Interact\
+X - Cancel\
+C - Settings\
